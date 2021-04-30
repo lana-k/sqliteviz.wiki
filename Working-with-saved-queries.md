@@ -12,10 +12,10 @@ You can find all queries that you saved in `My queries` (fig. 1).
 
 To manipulate one query hover the cursor over the row with the query and choose the action:
 
-* <img src="src/assets/images/rename.svg"/> - rename a query
-* <img src="src/assets/images/copy.svg"/> - duplicate a query
-* <img src="src/assets/images/file-export.svg"/> - export a query to json file
-* <img src="src/assets/images/delete.svg"/> - delete a query
+* <img src="./img/rename.svg"/> - rename a query
+* <img src="./img/copy.svg"/> - duplicate a query
+* <img src="./img/file-export.svg"/> - export a query to json file
+* <img src="./img/delete.svg"/> - delete a query
 
 To edit the text of a query or its chart settings click on the respective row. You will be redirected to `Editor` where the chosen query will be opened in a tab.
 

@@ -7,7 +7,7 @@ The latest release of sqliteviz is running on [Github pages][6]. The simplest wa
 You can choose a database or CSV file right on the welcom page (fig. 1). The supported file extentions: `.csv`, `.db`,`.sqlite` and `.sqlite3`.
 
 <p align="center">
-   <img class="figure" src="https://github.com/lana-k/sqliteviz/tree/master/src/assets/images/Screenshot_welcome.png" width="400"/>
+   <img class="figure" src="/Screenshot_welcome.png" width="400"/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ You can choose a database or CSV file right on the welcom page (fig. 1). The sup
 If you choose a CSV file it will be parsed. Then sqliteviz creates a new database with data from the CSV in `csv_import` table. You can change parsing settings in the dialog which is shown automatically if you choose a CSV file (fig. 2).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_csv.png" width="650"/>
+   <img class="figure" src="/Screenshot_csv.png" width="650"/>
 </p>
 
 <p align="center">

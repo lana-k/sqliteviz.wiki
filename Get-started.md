@@ -1,5 +1,3 @@
-## Get started
-
 The latest release of sqliteviz is running on [Github pages][1]. The simplest way to start is to use sqliteviz there.
 
 ### Choose a databese or CSV file

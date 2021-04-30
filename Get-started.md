@@ -1,6 +1,6 @@
 ## Get started
 
-The latest release of sqliteviz is running on [Github pages][6]. The simplest way to start is to use sqliteviz there.
+The latest release of sqliteviz is running on [Github pages][1]. The simplest way to start is to use sqliteviz there.
 
 ### Choose a databese or CSV file
 
@@ -82,7 +82,7 @@ The query result will be displayed in the result panel in table mode (fig. 5).
 
 #### Create a chart
 
-After running a query you can switch result panel to the chart mode and create a chart with a `react-chart-editor` component. The same component with some additional features is used in Plotly Chart Studio. Explore its [documentation][7] to learn how to build charts with `react-chart-editor`.
+After running a query you can switch result panel to the chart mode and create a chart with a `react-chart-editor` component. The same component with some additional features is used in Plotly Chart Studio. Explore its [documentation][2] to learn how to build charts with `react-chart-editor`.
 
 ### Save a query
 
@@ -91,3 +91,6 @@ Press `Save` button in the top toolbar or use `Ctrl+s`(`Cmd+s` for MacOS) keyboa
 After that the query will be in the list on `My queries` page.
 
 > **Note:**  Only the text of the query and chart settings will be saved. The result of the query execution won't be saved.
+
+[1]: https://lana-k.github.io/sqliteviz
+[2]: https://plotly.com/chart-studio-help/tutorials/#basic

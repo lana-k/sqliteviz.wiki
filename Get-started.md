@@ -1,13 +1,11 @@
-## Get started
-
-The latest release of sqliteviz is running on [Github pages][6]. The simplest way to start is to use sqliteviz there.
+The latest release of sqliteviz is running on [Github pages][1]. The simplest way to start is to use sqliteviz there.
 
 ### Choose a databese or CSV file
 
 You can choose a database or CSV file right on the welcom page (fig. 1). The supported file extentions: `.csv`, `.db`,`.sqlite` and `.sqlite3`.
 
 <p align="center">
-   <img class="figure" src="./Screenshot_welcome.png" width="400"/>
+   <img class="figure" src="./img/Screenshot_welcome.png" width="400"/>
 </p>
 
 <p align="center">
@@ -19,7 +17,7 @@ You can choose a database or CSV file right on the welcom page (fig. 1). The sup
 If you choose a CSV file it will be parsed. Then sqliteviz creates a new database with data from the CSV in `csv_import` table. You can change parsing settings in the dialog which is shown automatically if you choose a CSV file (fig. 2).
 
 <p align="center">
-   <img class="figure" src="./Screenshot_csv.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_csv.png" width="650"/>
 </p>
 
 <p align="center">
@@ -31,7 +29,7 @@ If you choose a CSV file it will be parsed. Then sqliteviz creates a new databas
 Choosing a database or CSV file is not a mandatory step. You can skip it and manipulate queries in sqliteviz without a database. Choose a database or CSV later in the left panel of the `Editor` when it's time to run a query (fig. 3).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_editor.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_editor.png" width="650"/>
 </p>
 
 <p align="center">
@@ -43,7 +41,7 @@ Choosing a database or CSV file is not a mandatory step. You can skip it and man
 After chosing a database or CSV you can browse tables, columns and their types in the left panel of the `Editor` (fig. 4).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_editor_with_db.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_editor_with_db.png" width="650"/>
 </p>
 
 <p align="center">
@@ -71,7 +69,7 @@ Press `Run` button in the top toolbar or use `Ctrl+r` or `Ctrl+Enter`(`Cmd+r` or
 The query result will be displayed in the result panel in table mode (fig. 5).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_result.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_result.png" width="650"/>
 </p>
 
 <p align="center">
@@ -82,7 +80,7 @@ The query result will be displayed in the result panel in table mode (fig. 5).
 
 #### Create a chart
 
-After running a query you can switch result panel to the chart mode and create a chart with a `react-chart-editor` component. The same component with some additional features is used in Plotly Chart Studio. Explore its [documentation][7] to learn how to build charts with `react-chart-editor`.
+After running a query you can switch result panel to the chart mode and create a chart with a `react-chart-editor` component. The same component with some additional features is used in Plotly Chart Studio. Explore its [documentation][2] to learn how to build charts with `react-chart-editor`.
 
 ### Save a query
 
@@ -91,3 +89,6 @@ Press `Save` button in the top toolbar or use `Ctrl+s`(`Cmd+s` for MacOS) keyboa
 After that the query will be in the list on `My queries` page.
 
 > **Note:**  Only the text of the query and chart settings will be saved. The result of the query execution won't be saved.
+
+[1]: https://lana-k.github.io/sqliteviz
+[2]: https://plotly.com/chart-studio-help/tutorials/#basic

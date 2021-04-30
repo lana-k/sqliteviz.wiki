@@ -31,7 +31,7 @@ If you choose a CSV file it will be parsed. Then sqliteviz creates a new databas
 Choosing a database or CSV file is not a mandatory step. You can skip it and manipulate queries in sqliteviz without a database. Choose a database or CSV later in the left panel of the `Editor` when it's time to run a query (fig. 3).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_editor.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_editor.png" width="650"/>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ Choosing a database or CSV file is not a mandatory step. You can skip it and man
 After chosing a database or CSV you can browse tables, columns and their types in the left panel of the `Editor` (fig. 4).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_editor_with_db.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_editor_with_db.png" width="650"/>
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@ Press `Run` button in the top toolbar or use `Ctrl+r` or `Ctrl+Enter`(`Cmd+r` or
 The query result will be displayed in the result panel in table mode (fig. 5).
 
 <p align="center">
-   <img class="figure" src="src/assets/images/Screenshot_result.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_result.png" width="650"/>
 </p>
 
 <p align="center">

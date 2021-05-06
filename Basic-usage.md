@@ -26,7 +26,7 @@ If you choose a CSV file it will be parsed. Then sqliteviz creates a new databas
   </sub>
 </p>
 
-Choosing a database or CSV file is not a mandatory step. Press `Create empty database` button and then fill an empty database using DDL and DML statements. A tab with an example of how to do it will be opened automatically (fig. 3).
+If you don't have a database or CSV press `Create empty database` button and then fill an empty database using DDL and DML statements. A tab with an example of how to do it will be opened automatically (fig. 3).
 
 <p align="center">
    <img class="figure" src="./img/Screenshot_editor.png" width="650"/>

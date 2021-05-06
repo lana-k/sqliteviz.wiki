@@ -15,4 +15,4 @@ Welcome to the sqliteviz wiki!
 [3]: https://github.com/lana-k/sqliteviz/wiki/Import-queries
 [4]: https://github.com/lana-k/sqliteviz/wiki/Export-database
 [5]: https://github.com/lana-k/sqliteviz/wiki/Predefined-queries
-[5]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries
+[6]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries

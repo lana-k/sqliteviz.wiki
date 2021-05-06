@@ -1,6 +1,7 @@
 Welcome to the sqliteviz wiki!
 
 ### For users
+- [Installation][0]
 - [Basic usage][1]
 - [Manage saved queries and chart settings][2]
 - [Import queries][3]
@@ -10,6 +11,7 @@ Welcome to the sqliteviz wiki!
 ### For developers
 - [Integrate predefined queries][6]
 
+[0]: https://github.com/lana-k/sqliteviz/wiki/Installation
 [1]: https://github.com/lana-k/sqliteviz/wiki/Basic-usage
 [2]: https://github.com/lana-k/sqliteviz/wiki/Manage-saved-queries-and-chart-settings
 [3]: https://github.com/lana-k/sqliteviz/wiki/Import-queries

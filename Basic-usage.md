@@ -5,7 +5,7 @@ The latest release of sqliteviz is running on [Github pages][1]. The simplest wa
 You can choose a database or CSV file right on the welcom page (fig. 1). The supported file extentions: `.csv`, `.db`,`.sqlite` and `.sqlite3`.
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_welcome.png" width="400"/>
+   <img class="figure" src="./img/Screenshot_welcome.png" width="800"/>
 </p>
 
 <p align="center">

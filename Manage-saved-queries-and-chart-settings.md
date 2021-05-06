@@ -21,7 +21,7 @@ To edit the text of a query or its chart settings click on the respective row. Y
 
 > **Note:** After opening a query there will be no chart for it even if you specified it and saved. That is so because there is no data to build the chart. Run the query and all saved chart settings will be applied.
 
-You can also delete or export to file a group of queries. Select queries with checkboxes and press `Delete`/`Export` button above the grid (fig. 2).
+You can also delete or export to a file a group of queries. Select queries with checkboxes and press `Delete`/`Export` button above the grid (fig. 2).
 
 <p align="center">
    <img class="figure" src="./img/Screenshot_group.png" width="600"/> 

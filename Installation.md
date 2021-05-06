@@ -1,0 +1,1 @@
+Basically, you don't need to install sqliteviz.

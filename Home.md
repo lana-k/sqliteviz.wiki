@@ -2,14 +2,16 @@ Welcome to the sqliteviz wiki!
 
 ### For users
 - [Basic usage][1]
-- [Import queries][2]
-- [Manage saved queries and chart settings][3]
-- [Predefined queries][4]
+- [Manage saved queries and chart settings][2]
+- [Import queries][3]
+- [Export database][4]
+- [Predefined queries][5]
 
 ### For developers
 - [Predefined queries][4]
 
 [1]: https://github.com/lana-k/sqliteviz/wiki/Basic-usage
-[2]: https://github.com/lana-k/sqliteviz/wiki/Import-queries
-[3]: https://github.com/lana-k/sqliteviz/wiki/Manage-saved-queries-and-chart-settings
-[4]: https://github.com/lana-k/sqliteviz/wiki/Predefined-queries
+[2]: https://github.com/lana-k/sqliteviz/wiki/Manage-saved-queries-and-chart-settings
+[3]: https://github.com/lana-k/sqliteviz/wiki/Import-queries
+[4]: https://github.com/lana-k/sqliteviz/wiki/Export-database
+[5]: https://github.com/lana-k/sqliteviz/wiki/Predefined-queries

@@ -1,4 +1,4 @@
-Predefined queries are useful queries that kind of comes out of the box. In sqliteviz deployed on [Github Pages][1] there are no predefined queries, but you may see them if you use sqliteviz integrated into another app.
+Predefined queries are useful queries that kind of come out of the box. In sqliteviz deployed on [Github Pages][1] there are no predefined queries, but you may see them if you use sqliteviz integrated into another app.
 
 These queries are shown in `My queries` list with a special label on the mouse over (fig. 1).
 

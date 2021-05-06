@@ -34,7 +34,7 @@ If you don't have a database or CSV press `Create empty database` button and the
 
 <p align="center">
   <sub>
-    Fig. 3: Editor (neither database nor CSV is chosen) 
+    Fig. 3: Editor (empty database) 
   </sub>
 </p>
 
@@ -46,7 +46,7 @@ Database tables, columns and their types are shown in the left panel of the `Edi
 
 <p align="center">
   <sub>
-    Fig. 4: Editor (database is chosen)
+    Fig. 4: Editor (not empty database)
   </sub>
 </p>
 

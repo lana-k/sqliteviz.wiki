@@ -1,10 +1,13 @@
 Welcome to the sqliteviz wiki!
 
+### For users
 - [Get started][1]
 - [Import queries][2]
 - [Manage saved queries and chart settings][3]
 - [Predefined queries][4]
 
+### For developers
+- [Predefined queries][4]
 
 [1]: https://github.com/lana-k/sqliteviz/wiki/Get-started
 [2]: https://github.com/lana-k/sqliteviz/wiki/Import-queries

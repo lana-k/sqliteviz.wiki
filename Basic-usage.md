@@ -26,7 +26,7 @@ If you choose a CSV file it will be parsed. Then sqliteviz creates a new databas
   </sub>
 </p>
 
-Choosing a database or CSV file is not a mandatory step. You can skip it and manipulate queries in sqliteviz without a database. Choose a database or CSV later in the left panel of the `Editor` when it's time to run a query (fig. 3).
+Choosing a database or CSV file is not a mandatory step. Press `Create empty database` button and then fill an empty database using DDL and DML statements. A tab with an example of how to do it will be opened automatically (fig. 3).
 
 <p align="center">
    <img class="figure" src="./img/Screenshot_editor.png" width="650"/>
@@ -38,7 +38,7 @@ Choosing a database or CSV file is not a mandatory step. You can skip it and man
   </sub>
 </p>
 
-After chosing a database or CSV you can browse tables, columns and their types in the left panel of the `Editor` (fig. 4).
+Database tables, columns and their types are shown in the left panel of the `Editor` (fig. 4).
 
 <p align="center">
    <img class="figure" src="./img/Screenshot_editor_with_db.png" width="650"/>
@@ -56,15 +56,17 @@ After chosing a database or CSV you can browse tables, columns and their types i
 
 Press `Create` button in the top toolbar or use `Ctrl+b`(`Cmd+b` for MacOS) keyboard shortcut to open a new tab for a query. The tab consists of two parts: a query text editor on the top and a result panel on the bottom.
 
-In the query text editor part you can specify a `SELECT` statement for getting data.
+In the query text editor part you can specify a `SELECT` statement for getting data or DDL/DML statements for modifying the database.
 
-The result panel has two modes: table view (fig. 4, fig. 5) and chart view (fig. 3). In the table view you can see the result of query running (fig. 5). In the chart view there is a chart editor component which allows to build a visialization from the result set.
+> **Note:** The query editor can show you hints: SQL keywords, table and column names. In a common case column names are shown in the hint if you specify the table name, e.g. `SELECT table_name.`. But if there is only one table in your database column names will be always available in the hint. Press `Ctrl+Space` to call a hint explicitly. 
+
+The result panel has two modes: table view (fig. 4, fig. 5) and chart view (fig. 3). In the table view, you can see the result of the query running (fig. 5). In the chart view, there is a chart editor component that allows building a visualization from the result set.
 
 #### Run a query
 
 Press `Run` button in the top toolbar or use `Ctrl+r` or `Ctrl+Enter`(`Cmd+r` or `Cmd+Enter` for MacOS) keyboard shortcut to execute a query in the current opened tab.
 
-> **Note:**  Running is not available if neither a database nor CSV was chosen or a query for the current tab is not specified.
+> **Note:**  Running is not available if a query for the current tab is not specified.
 
 The query result will be displayed in the result panel in table mode (fig. 5).
 
@@ -86,7 +88,7 @@ After running a query you can switch result panel to the chart mode and create a
 
 Press `Save` button in the top toolbar or use `Ctrl+s`(`Cmd+s` for MacOS) keyboard shortcut to save a query in the current opened tab to local storage of your browser.
 
-After that the query will be in the list on `My queries` page.
+After that, the query will be in the list on `My queries` page.
 
 > **Note:**  Only the text of the query and chart settings will be saved. The result of the query execution won't be saved.
 

@@ -11,6 +11,6 @@ These queries are shown in `My queries` list with a special label on the mouse o
   </sub>
 </p>
 
-As a user you can't rename or delete a predefined query. You can't save changes in a predefined query, but you can save them as a new your own query. The rest operations (copy and export) are available.
+As a user, you can't rename or delete a predefined query. You can't save changes in a predefined query, but you can save them as a new your own query. The rest operations (copy and export) are available.
 
 [1]: https://lana-k.github.io/sqliteviz

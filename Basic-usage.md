@@ -17,7 +17,7 @@ You can choose a database or CSV file right on the welcom page (fig. 1). The sup
 If you choose a CSV file it will be parsed. Then sqliteviz creates a new database with data from the CSV in `csv_import` table. You can change parsing settings in the dialog which is shown automatically if you choose a CSV file (fig. 2).
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_csv.png" width="650"/>
+   <img class="figure" src="./img/Screenshot_csv.png" width="700"/>
 </p>
 
 <p align="center">

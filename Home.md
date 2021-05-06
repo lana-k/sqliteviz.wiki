@@ -1,7 +1,7 @@
 Welcome to the sqliteviz wiki!
 
 ### For users
-- [Get started][1]
+- [Basic usage][1]
 - [Import queries][2]
 - [Manage saved queries and chart settings][3]
 - [Predefined queries][4]

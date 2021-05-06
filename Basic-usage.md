@@ -60,7 +60,7 @@ In the query text editor part you can specify a `SELECT` statement for getting d
 
 > **Note:** The query editor can show you hints: SQL keywords, table and column names. In a common case column names are shown in the hint if you specify the table name, e.g. `SELECT table_name.`. But if there is only one table in your database column names will be always available in the hint. Press `Ctrl+Space` to call a hint explicitly. 
 
-The result panel has two modes: table view (fig. 4, fig. 5) and chart view (fig. 3). In the table view, you can see the result of the query running (fig. 5). In the chart view, there is a chart editor component that allows building a visualization from the result set.
+The result panel has two modes: table view (fig. 3, fig. 5) and chart view (fig. 4). In the table view, you can see the result of the query running (fig. 5). In the chart view, there is a chart editor component that allows building a visualization from the result set.
 
 #### Run a query
 

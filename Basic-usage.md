@@ -1,5 +1,3 @@
-The latest release of sqliteviz is running on [Github pages][1]. The simplest way to start is to use sqliteviz there.
-
 ### Choose a databese or CSV file
 
 You can choose a database or CSV file right on the welcom page (fig. 1). The supported file extentions: `.csv`, `.db`,`.sqlite` and `.sqlite3`.

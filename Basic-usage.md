@@ -1,4 +1,4 @@
-### Choose a databese or CSV file
+### Choose a database or CSV file
 
 You can choose a database or CSV file right on the welcom page (fig. 1). The supported file extentions: `.csv`, `.db`,`.sqlite` and `.sqlite3`.
 

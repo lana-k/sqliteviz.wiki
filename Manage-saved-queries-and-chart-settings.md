@@ -14,7 +14,7 @@ To manipulate one query hover the cursor over the row with the query and choose 
 
 * <img src="./img/rename.svg"/> - rename a query
 * <img src="./img/copy.svg"/> - duplicate a query
-* <img src="./img/file-export.svg"/> - export a query to json file
+* <img src="./img/file-export.svg"/> - export a query to JSON file
 * <img src="./img/delete.svg"/> - delete a query
 
 To edit the text of a query or its chart settings click on the respective row. You will be redirected to `Editor` where the chosen query will be opened in a tab.

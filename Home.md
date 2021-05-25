@@ -9,6 +9,9 @@ Welcome to the sqliteviz wiki!
 - [Predefined queries][5]
 - [SQLite compile options][6]
 
+#### Examples and tutorials
+- [How to rename columns after CSV import][8]
+
 ### For developers
 - [Integrate predefined queries][7]
 
@@ -20,3 +23,4 @@ Welcome to the sqliteviz wiki!
 [5]: https://github.com/lana-k/sqliteviz/wiki/Predefined-queries
 [6]: https://github.com/lana-k/sqliteviz/wiki/SQLite-compile-options
 [7]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries
+[8]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries

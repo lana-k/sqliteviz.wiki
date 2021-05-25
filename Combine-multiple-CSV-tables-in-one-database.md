@@ -1,0 +1,1 @@
+Sometimes it's useful to have multiple different CSV tables in one database. E.g. you can join them with SQL. In sqliteviz you can not only create a database from a CSV file but also add another table from CSV in an existing database. 

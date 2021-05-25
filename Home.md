@@ -7,9 +7,10 @@ Welcome to the sqliteviz wiki!
 - [Import queries][3]
 - [Export database][4]
 - [Predefined queries][5]
+- [SQLite compile options][6]
 
 ### For developers
-- [Integrate predefined queries][6]
+- [Integrate predefined queries][7]
 
 [0]: https://github.com/lana-k/sqliteviz/wiki/Installation
 [1]: https://github.com/lana-k/sqliteviz/wiki/Basic-usage
@@ -17,4 +18,5 @@ Welcome to the sqliteviz wiki!
 [3]: https://github.com/lana-k/sqliteviz/wiki/Import-queries
 [4]: https://github.com/lana-k/sqliteviz/wiki/Export-database
 [5]: https://github.com/lana-k/sqliteviz/wiki/Predefined-queries
-[6]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries
+[6]: https://github.com/lana-k/sqliteviz/wiki/SQLite-compile-options
+[7]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries

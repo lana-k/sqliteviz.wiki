@@ -3,7 +3,7 @@ Welcome to the sqliteviz wiki!
 ### For users
 - [Installation][0]
 - [Basic usage][1]
-- [Combine multiple CSV tables in one database][9]
+- [Import several CSV files as a tables in one database][9]
 - [Manage saved queries and chart settings][2]
 - [Import queries][3]
 - [Export database][4]
@@ -25,4 +25,4 @@ Welcome to the sqliteviz wiki!
 [6]: https://github.com/lana-k/sqliteviz/wiki/SQLite-compile-options
 [7]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-queries
 [8]: https://github.com/lana-k/sqliteviz/wiki/How-to-rename-columns-after-CSV-import
-[9]: https://github.com/lana-k/sqliteviz/wiki/Combine-multiple-CSV-tables-in-one-database
+[9]: https://github.com/lana-k/sqliteviz/wiki/Import-several-CSV-files-as-a-tables-in-one-database

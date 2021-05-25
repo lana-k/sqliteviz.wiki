@@ -27,7 +27,7 @@ If you choose a CSV file it will be parsed. Then sqliteviz creates a new databas
 If you don't have a database or CSV press `Create empty database` button and then fill an empty database using DDL and DML statements. A tab with an example of how to do it will be opened automatically (fig. 3).
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_editor.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_editor.png?0.13.0" width="700"/>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ If you don't have a database or CSV press `Create empty database` button and the
 Database tables, columns and their types are shown in the left panel of the `Editor` (fig. 4).
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_editor_with_db.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_editor_with_db.png?0.13.0" width="700"/>
 </p>
 
 <p align="center">
@@ -69,7 +69,7 @@ Press `Run` button in the top toolbar or use `Ctrl+r` or `Ctrl+Enter`(`Cmd+r` or
 The query result will be displayed in the result panel in table mode (fig. 5).
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_result.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_result.png?0.13.0" width="700"/>
 </p>
 
 <p align="center">

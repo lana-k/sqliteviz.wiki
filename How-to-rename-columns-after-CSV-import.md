@@ -21,4 +21,4 @@ RENAME COLUMN col2 TO y;
 ALTER TABLE dots
 RENAME COLUMN col3 TO z;
 ```
-- Click `Run`
+- Click <img src="./img/run.svg"/> to run the script

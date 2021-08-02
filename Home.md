@@ -7,6 +7,7 @@ Welcome to the sqliteviz wiki!
 - [Manage saved inquiries and chart settings][2]
 - [Import inquiries][3]
 - [Export database][4]
+- [Pivot table][10]
 - [Predefined inquiries][5]
 - [SQLite compile options][6]
 
@@ -26,3 +27,4 @@ Welcome to the sqliteviz wiki!
 [7]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-inquiries
 [8]: https://github.com/lana-k/sqliteviz/wiki/How-to-rename-columns-after-CSV-import
 [9]: https://github.com/lana-k/sqliteviz/wiki/Combine-multiple-CSV-tables-in-one-database
+[10]: https://github.com/lana-k/sqliteviz/wiki/Pivot-table

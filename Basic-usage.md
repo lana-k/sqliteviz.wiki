@@ -75,6 +75,8 @@ After running a query switch any panel to the visualisation.  Switch to the disi
 * <img src="./img/chart.svg"/> - Switch to a chart type visualisation.
 * <img src="./img/pivot.svg"/> - Switch to a pivot type visualisation.
 
+> **Note:**  All unsaved changes in the current visualisation will be lost when you switch to the other visualisation type.
+
 A pivot table can be represented as a plane table or visualised with a chart. Read more details of working with pivot in [Pivot tables][2].
 
 All customised charts in sqliteviz are created with a `react-chart-editor` component (fig. 5). The same component with some additional features is used in Plotly Chart Studio. Explore its [documentation][1] to learn how to build charts with `react-chart-editor`.
@@ -88,6 +90,8 @@ All customised charts in sqliteviz are created with a `react-chart-editor` compo
     Fig. 5: Visualisation with a chart
   </sub>
 </p>
+
+You can save any visualisation as an image by clicking  <img src="./img/camera.svg"/>.
 
 ### Save an inquiry
 

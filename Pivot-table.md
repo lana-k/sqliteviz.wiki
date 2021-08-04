@@ -19,7 +19,7 @@ A pivot visualisation has the following settings:
 </p>
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_pivot_heatmap.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_pivot_heatmap.png" width="900"/>
 </p>
 <p align="center">
   <sub>
@@ -28,7 +28,7 @@ A pivot visualisation has the following settings:
 </p>
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_pivot_barchart.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_pivot_barchart.png" width="900"/>
 </p>
 <p align="center">
   <sub>
@@ -39,7 +39,7 @@ A pivot visualisation has the following settings:
 There are several built in chart views for a pivot. But you can build your own with `Custom chart` view (fig. 4).
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_pivot_custom chart.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_pivot_custom chart.png" width="900"/>
 </p>
 <p align="center">
   <sub>

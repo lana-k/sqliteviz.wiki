@@ -1,3 +1,5 @@
+## Rename columns
+
 If sqliteviz parses CSV without `Use first row as column headers` option then it will name the columns like `col1`, `col2` etc. You can easily rename the columns after import with `ALTER TABLE` statements like this:
 
 ```
@@ -20,5 +22,26 @@ RENAME COLUMN col2 TO y;
 
 ALTER TABLE dots
 RENAME COLUMN col3 TO z;
+```
+
+- Click <img src="./img/run.svg"/> to run the script
+
+
+## Rename table
+
+```
+ALTER TABLE <current_table_name>
+RENAME TO <new_table_name>;
+```
+
+### Example
+
+There is a table `dots`. Here are the steps to rename it to `point`:
+
+- Click `Create` in the top toolbar
+- In the opened query editor write a script
+
+```
+ALTER TABLE dots RENAME TO point
 ```
 - Click <img src="./img/run.svg"/> to run the script

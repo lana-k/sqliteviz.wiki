@@ -10,7 +10,7 @@ A pivot visualisation has the following settings:
 
 
 <p align="center">
-   <img class="figure" src="./img/Screenshot_pivot_table.png" width="700"/>
+   <img class="figure" src="./img/Screenshot_pivot_table.png" width="800"/>
 </p>
 <p align="center">
   <sub>

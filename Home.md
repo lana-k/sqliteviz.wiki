@@ -12,6 +12,7 @@ Welcome to the sqliteviz wiki!
 
 ## Examples and tutorials
 1. [How to rename tables and columns after CSV import][8]
+2. [How to build a pivot table in SQL(ite)][10]
 
 # For developers
 1. [Integrate predefined inquiries][7]
@@ -26,3 +27,4 @@ Welcome to the sqliteviz wiki!
 [7]: Integrate-predefined-inquiries
 [8]: How-to-rename-tables-and-columns-after-CSV-import
 [9]: Multiple-CSV-file-import
+[10]: How-to-build-a-pivot-table-in-SQLite

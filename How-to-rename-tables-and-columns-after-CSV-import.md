@@ -1,15 +1,17 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Rename columns](#rename-columns)
-	- [Column rename example](#column-rename-example)
+  - [Column rename example](#column-rename-example)
 - [Rename table](#rename-table)
-	- [Table rename example](#table-rename-example)
+  - [Table rename example](#table-rename-example)
 
 <!-- /TOC -->
 
 # Rename columns
 
-If sqliteviz parses CSV without `Use first row as column headers` option then it will name the columns like `col1`, `col2` etc. You can easily rename the columns after import with `ALTER TABLE` statements like this:
+If sqliteviz parses CSV without `Use first row as column headers` option then
+it will name the columns like `col1`, `col2` etc. You can easily rename the
+columns after import with `ALTER TABLE` statements like this:
 
 ```sql
 ALTER TABLE your_table_name

@@ -1,19 +1,30 @@
-## Rename columns
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Rename columns](#rename-columns)
+	- [Column rename example](#column-rename-example)
+- [Rename table](#rename-table)
+	- [Table rename example](#table-rename-example)
+
+<!-- /TOC -->
+
+# Rename columns
 
 If sqliteviz parses CSV without `Use first row as column headers` option then it will name the columns like `col1`, `col2` etc. You can easily rename the columns after import with `ALTER TABLE` statements like this:
 
-```
-ALTER TABLE <your_table_name>
-RENAME COLUMN <current_column_name> TO <new_column_name>;
+```sql
+ALTER TABLE your_table_name
+RENAME COLUMN current_column_name TO new_column_name;
 ```
 
-### Example
+## Column rename example
 
-There is a table `dots` with columns `col1`, `col2`, `col3`. Here are the steps to rename the columns to `x`, `y` and `z` respectively:
+There is a table `dots` with columns `col1`, `col2`, `col3`. Here are the steps
+to rename the columns to `x`, `y` and `z` respectively:
 
 - Click `Create` in the top toolbar
 - In the opened query editor write a script
-```
+
+```sql
 ALTER TABLE dots
 RENAME COLUMN col1 TO x;
 
@@ -27,21 +38,22 @@ RENAME COLUMN col3 TO z;
 - Click <img src="./img/run.svg"/> to run the script
 
 
-## Rename table
+# Rename table
 
-```
-ALTER TABLE <current_table_name>
-RENAME TO <new_table_name>;
+```sql
+ALTER TABLE current_table_name
+RENAME TO new_table_name;
 ```
 
-### Example
+## Table rename example
 
 There is a table `dots`. Here are the steps to rename it to `point`:
 
 - Click `Create` in the top toolbar
 - In the opened query editor write a script
 
-```
+```sql
 ALTER TABLE dots RENAME TO point
 ```
+
 - Click <img src="./img/run.svg"/> to run the script

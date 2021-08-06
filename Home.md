@@ -1,30 +1,28 @@
 Welcome to the sqliteviz wiki!
 
-### For users
-- [Installation][0]
-- [Basic usage][1]
-- [Import several CSV files as tables in one database][9]
-- [Manage saved queries and chart settings][2]
-- [Import queries][3]
-- [Export database][4]
-- [Pivot table][10]
-- [Predefined inquiries][5]
-- [SQLite compile options][6]
+# For users
+1. [Installation][0]
+2. [Basic usage][1]
+3. [Multiple CSV file import][9]
+4. [Manage inquiries][2]
+5. [Export current database][4]
+6. [Pivot table][3]
+7. [Predefined inquiries][5]
+8. [Diagnostic information][6]
 
-#### Examples and tutorials
-- [How to rename tables and columns after CSV import][8]
+## Examples and tutorials
+1. [How to rename tables and columns after CSV import][8]
 
-### For developers
-- [Integrate predefined inquiries][7]
+# For developers
+1. [Integrate predefined inquiries][7]
 
-[0]: https://github.com/lana-k/sqliteviz/wiki/Installation
-[1]: https://github.com/lana-k/sqliteviz/wiki/Basic-usage
-[2]: https://github.com/lana-k/sqliteviz/wiki/Manage-saved-inquiries-and-chart-settings
-[3]: https://github.com/lana-k/sqliteviz/wiki/Import-inquiries
-[4]: https://github.com/lana-k/sqliteviz/wiki/Export-database
-[5]: https://github.com/lana-k/sqliteviz/wiki/Predefined-inquiries
-[6]: https://github.com/lana-k/sqliteviz/wiki/SQLite-compile-options
-[7]: https://github.com/lana-k/sqliteviz/wiki/Integrate-predefined-inquiries
-[8]: https://github.com/lana-k/sqliteviz/wiki/How-to-rename-columns-after-CSV-import
-[9]: https://github.com/lana-k/sqliteviz/wiki/Combine-multiple-CSV-tables-in-one-database
-[10]: https://github.com/lana-k/sqliteviz/wiki/Pivot-table
+[0]: Installation
+[1]: Basic-usage
+[2]: Manage-inquiries
+[3]: Pivot-table
+[4]: Export-current-database
+[5]: Predefined-inquiries
+[6]: Diagnostic-information
+[7]: Integrate-predefined-inquiries
+[8]: How-to-rename-tables-and-columns-after-CSV-import
+[9]: Multiple-CSV-file-import

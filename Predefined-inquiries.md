@@ -1,9 +1,11 @@
+<!--
 ---
 description: ''
 sidebar: 'docs'
 prev: '/docs/Pivot-table/'
 next: '/docs/Diagnostic-information/'
 ---
+-->
 
 Predefined inquiries come out of the box on the sqliteviz instance. In sqliteviz
 deployed on [Github Pages][1] there are no predefined inquiries, but you may

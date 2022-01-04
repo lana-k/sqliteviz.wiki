@@ -1,8 +1,10 @@
+<!--
 ---
 description: ''
 sidebar: 'docs'
 next: '/docs/Basic-usage/'
 ---
+-->
 
 The latest release of sqliteviz is running on [Github pages][1].
 

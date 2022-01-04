@@ -1,9 +1,11 @@
+<!--
 ---
 description: ''
 sidebar: 'docs'
 prev: '/docs/Predefined-inquiries/'
 next: '/docs/Diagnostic-information/'
 ---
+-->
 
 SQLite running in sqliteviz is compiled with particular [options][1] that can
 enable or disable some SQLite features. You can get a list of them in `App

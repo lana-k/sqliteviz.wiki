@@ -1,3 +1,10 @@
+---
+description: ''
+sidebar: 'docs'
+prev: '/docs/Installation/'
+next: '/docs/Multiple-CSV-file-import/'
+---
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Choose SQLite database or CSV file](#choose-sqlite-database-or-csv-file)

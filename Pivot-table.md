@@ -1,3 +1,10 @@
+---
+description: ''
+sidebar: 'docs'
+prev: '/docs/Export-current-database/'
+next: '/docs/Predefined-inquiries/'
+---
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Pivot table UI](#pivot-table-ui)

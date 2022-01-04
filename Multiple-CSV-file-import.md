@@ -1,3 +1,10 @@
+---
+description: ''
+sidebar: 'docs'
+prev: '/docs/Basic-usage/'
+next: '/docs/Manage-inquiries/'
+---
+
 Sometimes it's useful to import several CSV files as tables in one database. For
 example, to be able to `JOIN` them in SQL.
 
